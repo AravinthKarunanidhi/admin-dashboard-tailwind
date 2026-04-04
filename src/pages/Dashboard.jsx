@@ -44,7 +44,7 @@ function Dashboard() {
 
               {/* Left: Title */}
               <div className="mb-4 sm:mb-0">
-                <h1 className="text-3xl md:text-4xl text-gray-800 dark:text-gray-100 font-bold">Dashboard</h1>
+                <h1 className="text-[length:calc(var(--text-3xl)*2)] md:text-[length:calc(var(--text-4xl)*2)] text-gray-800 dark:text-gray-100 font-bold">Dashboard</h1>
               </div>
 
               {/* Right: Actions */}
