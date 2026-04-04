@@ -61,6 +61,12 @@ function KPISummary() {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 mb-6">
       {kpis.map((kpi) => {
+        const badgeTone =
+          kpi.change < 0
+            ? 'text-red-700 bg-red-500/20'
+            : kpi.change <= 8
+              ? 'text-orange-700 bg-orange-500/20'
+              : 'text-green-700 bg-green-500/20';
         const isPositive = kpi.change >= 0;
         return (
           <div key={kpi.id} className="flex flex-col bg-white dark:bg-gray-800 shadow-xs rounded-xl p-5">
@@ -77,7 +83,7 @@ function KPISummary() {
               <div className="text-2xl font-bold text-gray-800 dark:text-gray-100 tabular-nums">
                 {kpi.value}
               </div>
-              <div className={`inline-flex items-center gap-0.5 text-sm font-medium px-1.5 rounded-full ${isPositive ? 'text-green-700 bg-green-500/20' : 'text-red-700 bg-red-500/20'}`}>
+              <div className={`inline-flex items-center gap-0.5 text-sm font-medium px-1.5 rounded-full ${badgeTone}`}>
                 <svg
                   className={`fill-current ${isPositive ? '' : 'rotate-180'}`}
                   width="10"
