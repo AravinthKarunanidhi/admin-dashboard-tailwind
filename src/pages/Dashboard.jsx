@@ -17,6 +17,7 @@ import DashboardCard10 from '../partials/dashboard/DashboardCard10';
 import DashboardCard11 from '../partials/dashboard/DashboardCard11';
 import DashboardCard12 from '../partials/dashboard/DashboardCard12';
 import DashboardCard13 from '../partials/dashboard/DashboardCard13';
+import KPISummary from '../partials/dashboard/KPISummary';
 import Banner from '../partials/Banner';
 
 function Dashboard() {
@@ -43,7 +44,7 @@ function Dashboard() {
 
               {/* Left: Title */}
               <div className="mb-4 sm:mb-0">
-                <h1 className="text-2xl md:text-3xl text-gray-800 dark:text-gray-100 font-bold">Dashboard</h1>
+                <h1 className="text-3xl md:text-4xl text-gray-800 dark:text-gray-100 font-bold">Dashboard</h1>
               </div>
 
               {/* Right: Actions */}
@@ -62,6 +63,9 @@ function Dashboard() {
               </div>
 
             </div>
+
+            {/* KPI Summary */}
+            <KPISummary />
 
             {/* Cards */}
             <div className="grid grid-cols-12 gap-6">
