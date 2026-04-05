@@ -18,6 +18,7 @@ import DashboardCard11 from '../partials/dashboard/DashboardCard11';
 import DashboardCard12 from '../partials/dashboard/DashboardCard12';
 import DashboardCard13 from '../partials/dashboard/DashboardCard13';
 import KPISummary from '../partials/dashboard/KPISummary';
+import FunnelWidget from '../partials/dashboard/FunnelWidget';
 import Banner from '../partials/Banner';
 
 function Dashboard() {
@@ -66,6 +67,8 @@ function Dashboard() {
 
             {/* KPI Summary */}
             <KPISummary />
+
+            <FunnelWidget />
 
             {/* Cards */}
             <div className="grid grid-cols-12 gap-6">
